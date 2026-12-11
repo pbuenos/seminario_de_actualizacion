@@ -105,7 +105,7 @@ Completá esta sección con las direcciones que proporcionen las plataformas
 después de desplegar y verificar las aplicaciones:
 
 - **Gradio en Render:** https://clase-5-gradio.onrender.com
-- **Streamlit Community Cloud:** pendiente de publicar.
+- **Streamlit Community Cloud:** https://seminariodeactualizacion-kwywhze4f4jsnvzabpqtsq.streamlit.app/
 
 ## Diferencias entre las herramientas
 
@@ -122,8 +122,8 @@ después de desplegar y verificar las aplicaciones:
 - [x] README de Clase 5 y README general del portfolio.
 - [x] Configuración de Render preparada en `render.yaml`.
 - [x] Aplicación Gradio desplegada y probada en Render.
-- [ ] Aplicación Streamlit desplegada y probada en Community Cloud.
-- [ ] La URL de Streamlit agregada a esta sección y al README general.
+- [x] Aplicación Streamlit desplegada y probada en Community Cloud.
+- [x] La URL de Streamlit agregada a esta sección y al README general.
 
-El despliegue de Gradio ya fue verificado en Render. Streamlit sigue pendiente
-hasta publicar la aplicación con la cuenta de GitHub y copiar su URL pública.
+Ambas interfaces fueron desplegadas y sus enlaces públicos quedaron registrados
+en este README y en el README general del portfolio.
