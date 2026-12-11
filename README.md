@@ -30,6 +30,9 @@ El código y la configuración para Render y Streamlit están en
 [`Clase_5/`](./Clase_5/README.md). Los enlaces públicos se agregan a esa guía
 después de desplegar las aplicaciones. El repositorio contiene una
 configuración `render.yaml` para facilitar la publicación de Gradio.
+La aplicación Gradio ya está publicada y verificada en
+https://clase-5-gradio.onrender.com. Falta publicar Streamlit Community Cloud
+y agregar su enlace al portfolio.
 
 La Clase 11 ya registra las publicaciones de los cuatro modelos en Hugging
 Face y las observaciones de su verificación. Los enlaces están disponibles en
