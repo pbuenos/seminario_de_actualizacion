@@ -3,6 +3,9 @@ services:
     name: clase-5-gradio
     runtime: python
     plan: free
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
     buildCommand: pip install -r Clase_5/requirements-gradio.txt
     startCommand: python Clase_5/gradio_app.py
   - type: web

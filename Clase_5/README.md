@@ -72,6 +72,7 @@ con estos comandos:
 
 - Instalación: `pip install -r Clase_5/requirements-gradio.txt`
 - Inicio: `python Clase_5/gradio_app.py`
+- Python: 3.13.5, fijado para mantener la compatibilidad con Gradio 5.0.0.
 
 Pasos para publicarlo:
 
