@@ -6,6 +6,7 @@ se incluyen según lo que requiere cada clase.
 
 ## Clases
 
+- [Clase 1: introducción al proyecto integrador](./Clase_1/README.md)
 - [Clase 2: preparación del entorno y primer proyecto](./Clase_2/README.md)
 - [Clase 3](./Clase_3/README.md)
 - [Clase 4: Gradio Blocks](./Clase_4/README.md)
@@ -16,6 +17,12 @@ se incluyen según lo que requiere cada clase.
 
 La Clase 6 se omite en este portfolio. Clase 7 compara ejecución local y
 remota del mismo modelo; sus límites se explican en la guía de la actividad.
+
+## Trabajos integradores
+
+- [Trabajo Práctico Integrador](./TP_Integrador/README.md)
+  ([app publicada](https://semaforo-de-resenas.onrender.com/))
+- [Trabajo Práctico Final](./TP_Final/README.md)
 
 ## Cómo trabajar con las actividades
 
