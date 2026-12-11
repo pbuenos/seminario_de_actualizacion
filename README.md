@@ -31,5 +31,6 @@ El código y la configuración para Render y Streamlit están en
 después de desplegar las aplicaciones. El repositorio contiene una
 configuración `render.yaml` para facilitar la publicación de Gradio.
 
-La guía de Clase 11 está preparada; los cuatro repositorios y sus enlaces
-quedan pendientes de publicar y verificar con la cuenta del estudiante.
+La Clase 11 ya registra las publicaciones de los cuatro modelos en Hugging
+Face y las observaciones de su verificación. Los enlaces están disponibles en
+el [cuestionario](./clase_11/CUESTIONARIO.md).

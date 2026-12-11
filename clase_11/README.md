@@ -153,5 +153,6 @@ predicción en tu propia PC.
 
 ## Estado
 
-Las guías están preparadas; los cuatro repositorios y sus enlaces quedan
-pendientes de crear y verificar con tu cuenta.
+Los cuatro repositorios fueron creados y verificados. Las URLs y las
+observaciones de la prueba de cada modelo quedan registradas en
+[`CUESTIONARIO.md`](./CUESTIONARIO.md).
